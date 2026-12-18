@@ -11,10 +11,13 @@ fi
 mkdir -p scorecard
 today="$(date -u +%Y-%m-%d)"
 since="$(date -u -d '8 days ago' +%Y-%m-%d)"
-# Ask only for the last week, and at most 100 pull requests: GitHub refuses a query that asks for
-# commits, reviews and authors of 300 (found on the first live run, December 18, 2026).
-"$gh_bin" pr list --repo "$GITHUB_REPOSITORY" --state merged --limit 100 --search "merged:>=$since" \
+# Ask only for the last week, and at most 30 pull requests. GitHub refuses a query above 500,000 nodes and each
+# pull request costs about 10,000, so 100 failed too (found on live runs 1 and 2, December 18, 2026).
+"$gh_bin" pr list --repo "$GITHUB_REPOSITORY" --state merged --limit 30 --search "merged:>=$since" \
   --json number,title,body,createdAt,mergedAt,labels,reviews,commits,author,additions,deletions > scorecard/prs.json
+if [ "$(python3 -c 'import json;print(len(json.load(open("scorecard/prs.json"))))')" -ge 30 ]; then
+  echo "::warning::30 merged pull requests came back, the most this query can ask for, so the scorecard may miss some. Run it more often or split the window."
+fi
 python3 "$py" scorecard/prs.json --days 7 > "scorecard/$today.md"
 cat "scorecard/$today.md" >> "${GITHUB_STEP_SUMMARY:-/dev/null}"
 # The issue is the scorecard plus one instruction, so the reader knows what is expected of them.
