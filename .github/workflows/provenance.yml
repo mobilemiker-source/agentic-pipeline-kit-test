@@ -1,0 +1,25 @@
+# Requires every pull request to declare whether an agent wrote it.
+# Installed with .github/scripts/check-provenance.sh, which it runs. Make "provenance" a required
+# check in step 8 of docs/SETUP-ORDER.md, after it has run once.
+name: provenance
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  provenance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Check provenance label and commit trailers
+        env:
+          PR_LABELS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
+        run: bash .github/scripts/check-provenance.sh "$PR_LABELS" "origin/$BASE_REF"

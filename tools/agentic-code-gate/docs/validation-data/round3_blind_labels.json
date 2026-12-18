@@ -1,0 +1,362 @@
+[
+ {
+  "n": 1,
+  "pkg": "pypdf",
+  "rule": "SF-PY-002",
+  "severity_at_time": "medium",
+  "file": "_reader.py",
+  "line": 1424,
+  "label": "idiom"
+ },
+ {
+  "n": 2,
+  "pkg": "pypdf",
+  "rule": "SF-PY-002",
+  "severity_at_time": "high",
+  "file": "_writer.py",
+  "line": 3239,
+  "label": "idiom"
+ },
+ {
+  "n": 3,
+  "pkg": "pypdf",
+  "rule": "SF-PY-002",
+  "severity_at_time": "high",
+  "file": "generic/_data_structures.py",
+  "line": 1025,
+  "label": "lead"
+ },
+ {
+  "n": 4,
+  "pkg": "pypdf",
+  "rule": "SF-PY-002",
+  "severity_at_time": "medium",
+  "file": "_text_extraction/_text_extractor.py",
+  "line": 306,
+  "label": "idiom"
+ },
+ {
+  "n": 5,
+  "pkg": "mcp",
+  "rule": "SF-PY-004",
+  "severity_at_time": "medium",
+  "file": "client/caching.py",
+  "line": 376,
+  "label": "idiom"
+ },
+ {
+  "n": 6,
+  "pkg": "mcp",
+  "rule": "SF-PY-003",
+  "severity_at_time": "medium",
+  "file": "server/streamable_http.py",
+  "line": 1009,
+  "label": "idiom"
+ },
+ {
+  "n": 7,
+  "pkg": "mcp",
+  "rule": "SF-PY-003",
+  "severity_at_time": "medium",
+  "file": "shared/direct_dispatcher.py",
+  "line": 95,
+  "label": "idiom"
+ },
+ {
+  "n": 8,
+  "pkg": "mcp",
+  "rule": "STB-003",
+  "severity_at_time": "high",
+  "file": "client/auth/extensions/client_credentials.py",
+  "line": 145,
+  "label": "misread"
+ },
+ {
+  "n": 9,
+  "pkg": "starlette",
+  "rule": "SEC-013",
+  "severity_at_time": "medium",
+  "file": "middleware/errors.py",
+  "line": 78,
+  "label": "misread"
+ },
+ {
+  "n": 10,
+  "pkg": "jsonschema",
+  "rule": "TST-006",
+  "severity_at_time": "high",
+  "file": "tests/fuzz_validate.py",
+  "line": 32,
+  "label": "idiom"
+ },
+ {
+  "n": 11,
+  "pkg": "pypdf",
+  "rule": "SF-PY-002",
+  "severity_at_time": "high",
+  "file": "_reader.py",
+  "line": 1016,
+  "label": "lead"
+ },
+ {
+  "n": 12,
+  "pkg": "mcp",
+  "rule": "SF-PY-004",
+  "severity_at_time": "medium",
+  "file": "server/_streamable_http_modern.py",
+  "line": 312,
+  "label": "idiom"
+ },
+ {
+  "n": 13,
+  "pkg": "mcp",
+  "rule": "SF-PY-003",
+  "severity_at_time": "medium",
+  "file": "server/streamable_http.py",
+  "line": 374,
+  "label": "idiom"
+ },
+ {
+  "n": 14,
+  "pkg": "mcp",
+  "rule": "SF-PY-003",
+  "severity_at_time": "medium",
+  "file": "server/streamable_http_manager.py",
+  "line": 367,
+  "label": "idiom"
+ },
+ {
+  "n": 15,
+  "pkg": "jsonschema",
+  "rule": "TST-006",
+  "severity_at_time": "high",
+  "file": "tests/test_validators.py",
+  "line": 2270,
+  "label": "misread"
+ },
+ {
+  "n": 16,
+  "pkg": "mcp",
+  "rule": "SF-PY-003",
+  "severity_at_time": "medium",
+  "file": "server/subscriptions.py",
+  "line": 113,
+  "label": "idiom"
+ },
+ {
+  "n": 17,
+  "pkg": "mcp",
+  "rule": "SF-PY-003",
+  "severity_at_time": "medium",
+  "file": "server/streamable_http.py",
+  "line": 875,
+  "label": "idiom"
+ },
+ {
+  "n": 18,
+  "pkg": "pypdf",
+  "rule": "SF-PY-002",
+  "severity_at_time": "medium",
+  "file": "_page.py",
+  "line": 2507,
+  "label": "idiom"
+ },
+ {
+  "n": 19,
+  "pkg": "mcp",
+  "rule": "SF-PY-004",
+  "severity_at_time": "medium",
+  "file": "server/_streamable_http_modern.py",
+  "line": 366,
+  "label": "idiom"
+ },
+ {
+  "n": 20,
+  "pkg": "mcp",
+  "rule": "STB-003",
+  "severity_at_time": "high",
+  "file": "shared/inbound.py",
+  "line": 281,
+  "label": "misread"
+ },
+ {
+  "n": 21,
+  "pkg": "mcp",
+  "rule": "STB-003",
+  "severity_at_time": "high",
+  "file": "server/auth/settings.py",
+  "line": 52,
+  "label": "misread"
+ },
+ {
+  "n": 22,
+  "pkg": "jsonschema",
+  "rule": "SF-PY-008",
+  "severity_at_time": "medium",
+  "file": "validators.py",
+  "line": 1224,
+  "label": "lead"
+ },
+ {
+  "n": 23,
+  "pkg": "mcp",
+  "rule": "SF-PY-004",
+  "severity_at_time": "medium",
+  "file": "cli/claude.py",
+  "line": 163,
+  "label": "idiom"
+ },
+ {
+  "n": 24,
+  "pkg": "pypdf",
+  "rule": "SF-PY-002",
+  "severity_at_time": "high",
+  "file": "_reader.py",
+  "line": 1012,
+  "label": "lead"
+ },
+ {
+  "n": 25,
+  "pkg": "mcp",
+  "rule": "SF-PY-004",
+  "severity_at_time": "medium",
+  "file": "client/auth/utils.py",
+  "line": 336,
+  "label": "idiom"
+ },
+ {
+  "n": 26,
+  "pkg": "mcp",
+  "rule": "STB-003",
+  "severity_at_time": "high",
+  "file": "client/auth/extensions/client_credentials.py",
+  "line": 147,
+  "label": "misread"
+ },
+ {
+  "n": 27,
+  "pkg": "pypdf",
+  "rule": "SF-PY-002",
+  "severity_at_time": "high",
+  "file": "_page.py",
+  "line": 1807,
+  "label": "lead"
+ },
+ {
+  "n": 28,
+  "pkg": "mcp",
+  "rule": "SF-PY-003",
+  "severity_at_time": "medium",
+  "file": "client/session.py",
+  "line": 536,
+  "label": "idiom"
+ },
+ {
+  "n": 29,
+  "pkg": "mcp",
+  "rule": "SF-PY-003",
+  "severity_at_time": "medium",
+  "file": "client/client.py",
+  "line": 168,
+  "label": "idiom"
+ },
+ {
+  "n": 30,
+  "pkg": "pypdf",
+  "rule": "SF-PY-004",
+  "severity_at_time": "high",
+  "file": "_writer.py",
+  "line": 3019,
+  "label": "idiom"
+ },
+ {
+  "n": 31,
+  "pkg": "mcp",
+  "rule": "SF-PY-003",
+  "severity_at_time": "medium",
+  "file": "client/session.py",
+  "line": 1486,
+  "label": "idiom"
+ },
+ {
+  "n": 32,
+  "pkg": "pypdf",
+  "rule": "SF-PY-002",
+  "severity_at_time": "high",
+  "file": "generic/_data_structures.py",
+  "line": 300,
+  "label": "idiom"
+ },
+ {
+  "n": 33,
+  "pkg": "mcp",
+  "rule": "SF-PY-004",
+  "severity_at_time": "medium",
+  "file": "shared/jsonrpc_dispatcher.py",
+  "line": 669,
+  "label": "idiom"
+ },
+ {
+  "n": 34,
+  "pkg": "mcp",
+  "rule": "SF-PY-003",
+  "severity_at_time": "medium",
+  "file": "server/streamable_http_manager.py",
+  "line": 248,
+  "label": "idiom"
+ },
+ {
+  "n": 35,
+  "pkg": "mcp",
+  "rule": "SF-PY-003",
+  "severity_at_time": "medium",
+  "file": "server/streamable_http.py",
+  "line": 1113,
+  "label": "idiom"
+ },
+ {
+  "n": 36,
+  "pkg": "mcp",
+  "rule": "SF-PY-003",
+  "severity_at_time": "medium",
+  "file": "client/streamable_http.py",
+  "line": 508,
+  "label": "idiom"
+ },
+ {
+  "n": 37,
+  "pkg": "mcp",
+  "rule": "SF-PY-004",
+  "severity_at_time": "medium",
+  "file": "client/caching.py",
+  "line": 358,
+  "label": "idiom"
+ },
+ {
+  "n": 38,
+  "pkg": "markdown_it",
+  "rule": "STB-003",
+  "severity_at_time": "high",
+  "file": "rules_core/smartquotes.py",
+  "line": 155,
+  "label": "misread"
+ },
+ {
+  "n": 39,
+  "pkg": "pypdf",
+  "rule": "SF-PY-002",
+  "severity_at_time": "high",
+  "file": "_page.py",
+  "line": 1818,
+  "label": "lead"
+ },
+ {
+  "n": 40,
+  "pkg": "mcp",
+  "rule": "SF-PY-003",
+  "severity_at_time": "medium",
+  "file": "client/streamable_http.py",
+  "line": 708,
+  "label": "idiom"
+ }
+]

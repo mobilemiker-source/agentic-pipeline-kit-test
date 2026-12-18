@@ -1,0 +1,14 @@
+{
+  "name": "agentic-code-gate-marketplace",
+  "description": "Quality gate for AI-written code: static checks, AI auditors and a pull-request pre-review.",
+  "owner": {
+    "name": "[company]"
+  },
+  "plugins": [
+    {
+      "name": "agentic-code-gate",
+      "source": "./",
+      "description": "Static checks and AI auditors for the failures AI-written code hides, plus a pull-request pre-review for the human reviewer."
+    }
+  ]
+}

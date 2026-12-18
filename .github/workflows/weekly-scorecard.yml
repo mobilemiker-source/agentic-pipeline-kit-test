@@ -1,0 +1,35 @@
+# Weekly scorecard: agent-authored versus human-authored work, with the proposed exit-trigger flags.
+# Runs on the default branch (a person cannot change it from a pull request), saves the report as a
+# GitHub issue (the durable record) and as an artifact, and assigns the issue to the named reader.
+#
+# Settings: repository variable SCORECARD_READER = the GitHub username who reads and acts on it.
+# The thresholds live in the agentic-dev plugin's scorecard.py and are not changed here.
+name: weekly-scorecard
+
+on:
+  schedule:
+    - cron: "17 12 * * 1"   # Mondays 12:17 UTC (7:17 am US Eastern in winter)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: write
+
+jobs:
+  scorecard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build the scorecard and open the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          READER: ${{ vars.SCORECARD_READER }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: bash .github/scripts/run-scorecard.sh
+      - uses: actions/upload-artifact@v6
+        with:
+          name: scorecard
+          path: scorecard
+          retention-days: 90

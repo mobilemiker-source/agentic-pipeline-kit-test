@@ -1,0 +1,48 @@
+# CI PIPELINE KIT: do not use this generic template. Use repo-files/.github/workflows/quality-gates.yml from the kit (docs/SETUP-ORDER.md).
+# Skeleton for the required quality checks. Copy to .github/workflows/quality-gates.yml,
+# fill in every TODO, then make each job a required status check in branch protection.
+# The same commands should appear in gate_commands in .agentic-dev/config.json so the
+# agent runs them locally before a task can be completed.
+name: quality-gates
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      # TODO: set up your language runtime and install dependencies here.
+      - name: Tests and lint
+        run: make check # TODO: replace with your test and lint command
+
+  secret-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      # TODO: add a secret scanner of your choice (for example gitleaks or trufflehog)
+      # and make it fail the job when it finds a secret. Check each tool's license terms
+      # for private or organization repositories before choosing.
+      - name: Placeholder
+        run: |
+          echo "No secret scanner configured yet."
+          exit 1
+
+  dependency-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      # TODO: add a dependency vulnerability scan for your package manager, or GitHub's
+      # dependency review action if your plan supports it for this repository.
+      - name: Placeholder
+        run: |
+          echo "No dependency scan configured yet."
+          exit 1

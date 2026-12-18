@@ -1,0 +1,362 @@
+[
+ {
+  "n": 1,
+  "pkg": "h3",
+  "rule": "SF-JS-005",
+  "severity_at_time": "medium",
+  "file": "src/rules/handlers/cache.ts",
+  "line": 143,
+  "label": "misread"
+ },
+ {
+  "n": 2,
+  "pkg": "zod",
+  "rule": "SF-JS-001",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v4/core/schemas.ts",
+  "line": 353,
+  "label": "lead"
+ },
+ {
+  "n": 3,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v3/tests/primitive.test.ts",
+  "line": 436,
+  "label": "idiom"
+ },
+ {
+  "n": 4,
+  "pkg": "h3",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/iron-crypto.test.ts",
+  "line": 150,
+  "label": "misread"
+ },
+ {
+  "n": 5,
+  "pkg": "class-validator",
+  "rule": "SF-JS-005",
+  "severity_at_time": "medium",
+  "file": "src/validation/ValidationExecutor.ts",
+  "line": 109,
+  "label": "misread"
+ },
+ {
+  "n": 6,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v4/classic/tests/registries.test.ts",
+  "line": 165,
+  "label": "idiom"
+ },
+ {
+  "n": 7,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v4/classic/tests/partial.test.ts",
+  "line": 25,
+  "label": "idiom"
+ },
+ {
+  "n": 8,
+  "pkg": "h3",
+  "rule": "SF-JS-005",
+  "severity_at_time": "medium",
+  "file": "src/h3.ts",
+  "line": 89,
+  "label": "misread"
+ },
+ {
+  "n": 9,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v3/tests/partials.test.ts",
+  "line": 63,
+  "label": "idiom"
+ },
+ {
+  "n": 10,
+  "pkg": "zod",
+  "rule": "SF-JS-005",
+  "severity_at_time": "medium",
+  "file": "packages/zod/src/v4/core/schemas.ts",
+  "line": 4025,
+  "label": "misread"
+ },
+ {
+  "n": 11,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v3/tests/string.test.ts",
+  "line": 16,
+  "label": "idiom"
+ },
+ {
+  "n": 12,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v4/classic/tests/record.test.ts",
+  "line": 391,
+  "label": "idiom"
+ },
+ {
+  "n": 13,
+  "pkg": "zod",
+  "rule": "SF-JS-005",
+  "severity_at_time": "medium",
+  "file": "packages/zod/src/v3/types.ts",
+  "line": 3342,
+  "label": "misread"
+ },
+ {
+  "n": 14,
+  "pkg": "h3",
+  "rule": "SEC-001",
+  "severity_at_time": "high",
+  "file": "docs/4.examples/handle-session.md",
+  "line": 130,
+  "label": "idiom"
+ },
+ {
+  "n": 15,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v4/classic/tests/literal.test.ts",
+  "line": 89,
+  "label": "idiom"
+ },
+ {
+  "n": 16,
+  "pkg": "h3",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/iron-crypto.test.ts",
+  "line": 171,
+  "label": "misread"
+ },
+ {
+  "n": 17,
+  "pkg": "h3",
+  "rule": "SF-JS-004",
+  "severity_at_time": "medium",
+  "file": "src/rules/cache.ts",
+  "line": 194,
+  "label": "idiom"
+ },
+ {
+  "n": 18,
+  "pkg": "h3",
+  "rule": "SEC-001",
+  "severity_at_time": "high",
+  "file": "docs/4.examples/handle-session.md",
+  "line": 205,
+  "label": "idiom"
+ },
+ {
+  "n": 19,
+  "pkg": "h3",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "src/utils/event.ts",
+  "line": 48,
+  "label": "idiom"
+ },
+ {
+  "n": 20,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v4/core/tests/extend.test.ts",
+  "line": 4,
+  "label": "idiom"
+ },
+ {
+  "n": 21,
+  "pkg": "h3",
+  "rule": "SEC-016",
+  "severity_at_time": "medium",
+  "file": "examples/cors.mjs",
+  "line": 6,
+  "label": "idiom"
+ },
+ {
+  "n": 22,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v4/classic/tests/date.test.ts",
+  "line": 12,
+  "label": "idiom"
+ },
+ {
+  "n": 23,
+  "pkg": "zod",
+  "rule": "SF-JS-004",
+  "severity_at_time": "medium",
+  "file": "packages/zod/src/v4/core/schemas.ts",
+  "line": 1230,
+  "label": "idiom"
+ },
+ {
+  "n": 24,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v3/tests/primitive.test.ts",
+  "line": 371,
+  "label": "idiom"
+ },
+ {
+  "n": 25,
+  "pkg": "h3",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/iron-crypto.test.ts",
+  "line": 193,
+  "label": "misread"
+ },
+ {
+  "n": 26,
+  "pkg": "h3",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/iron-crypto.test.ts",
+  "line": 205,
+  "label": "misread"
+ },
+ {
+  "n": 27,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v4/classic/tests/literal.test.ts",
+  "line": 12,
+  "label": "idiom"
+ },
+ {
+  "n": 28,
+  "pkg": "h3",
+  "rule": "SF-JS-005",
+  "severity_at_time": "medium",
+  "file": "src/middleware.ts",
+  "line": 182,
+  "label": "misread"
+ },
+ {
+  "n": 29,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v3/tests/pickomit.test.ts",
+  "line": 85,
+  "label": "idiom"
+ },
+ {
+  "n": 30,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v3/tests/object.test.ts",
+  "line": 137,
+  "label": "idiom"
+ },
+ {
+  "n": 31,
+  "pkg": "h3",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/iron-crypto.test.ts",
+  "line": 197,
+  "label": "misread"
+ },
+ {
+  "n": 32,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v4/classic/tests/function.test.ts",
+  "line": 119,
+  "label": "idiom"
+ },
+ {
+  "n": 33,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v3/tests/function.test.ts",
+  "line": 99,
+  "label": "idiom"
+ },
+ {
+  "n": 34,
+  "pkg": "zod",
+  "rule": "SF-JS-001",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v4/core/schemas.ts",
+  "line": 1424,
+  "label": "lead"
+ },
+ {
+  "n": 35,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v4/classic/tests/lazy.test.ts",
+  "line": 112,
+  "label": "idiom"
+ },
+ {
+  "n": 36,
+  "pkg": "h3",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/iron-crypto.test.ts",
+  "line": 75,
+  "label": "misread"
+ },
+ {
+  "n": 37,
+  "pkg": "h3",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/iron-crypto.test.ts",
+  "line": 302,
+  "label": "misread"
+ },
+ {
+  "n": 38,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v3/tests/recursive.test.ts",
+  "line": 39,
+  "label": "idiom"
+ },
+ {
+  "n": 39,
+  "pkg": "zod",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "packages/zod/src/v3/tests/record.test.ts",
+  "line": 29,
+  "label": "idiom"
+ },
+ {
+  "n": 40,
+  "pkg": "zod",
+  "rule": "SF-JS-004",
+  "severity_at_time": "medium",
+  "file": "packages/zod/src/v4/core/util.ts",
+  "line": 545,
+  "label": "idiom"
+ }
+]

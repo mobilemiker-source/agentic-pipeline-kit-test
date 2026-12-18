@@ -1,0 +1,362 @@
+[
+ {
+  "n": 1,
+  "pkg": "i18next",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/typescript/parse-interpolation-false/t.test.ts",
+  "line": 37,
+  "label": "idiom"
+ },
+ {
+  "n": 2,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/logger.test.js",
+  "line": 39,
+  "label": "misread"
+ },
+ {
+  "n": 3,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/logger.test.js",
+  "line": 541,
+  "label": "misread"
+ },
+ {
+  "n": 4,
+  "pkg": "i18next",
+  "rule": "SF-JS-005",
+  "severity_at_time": "medium",
+  "file": "src/i18next.js",
+  "line": 506,
+  "label": "lead"
+ },
+ {
+  "n": 5,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/container.test.js",
+  "line": 17,
+  "label": "misread"
+ },
+ {
+  "n": 6,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/logger-legacy.test.js",
+  "line": 73,
+  "label": "misread"
+ },
+ {
+  "n": 7,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/logger.test.js",
+  "line": 166,
+  "label": "misread"
+ },
+ {
+  "n": 8,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/log-exception.test.js",
+  "line": 37,
+  "label": "misread"
+ },
+ {
+  "n": 9,
+  "pkg": "i18next",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/typescript/selector-custom-types/t.test.ts",
+  "line": 100,
+  "label": "idiom"
+ },
+ {
+  "n": 10,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/transports/error.test.js",
+  "line": 107,
+  "label": "misread"
+ },
+ {
+  "n": 11,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/container.test.js",
+  "line": 26,
+  "label": "misread"
+ },
+ {
+  "n": 12,
+  "pkg": "formik",
+  "rule": "SF-JS-005",
+  "severity_at_time": "medium",
+  "file": "website/src/components/Search.tsx",
+  "line": 73,
+  "label": "lead"
+ },
+ {
+  "n": 13,
+  "pkg": "i18next",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/typescript/misc/languageDetector.test.ts",
+  "line": 14,
+  "label": "idiom"
+ },
+ {
+  "n": 14,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/winston.test.js",
+  "line": 21,
+  "label": "misread"
+ },
+ {
+  "n": 15,
+  "pkg": "yargs",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/validation.mjs",
+  "line": 1252,
+  "label": "idiom"
+ },
+ {
+  "n": 16,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/transports/error.test.js",
+  "line": 50,
+  "label": "misread"
+ },
+ {
+  "n": 17,
+  "pkg": "i18next",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/typescript/strict-interpolation-checks-nonstrict-keys/t.test.ts",
+  "line": 15,
+  "label": "idiom"
+ },
+ {
+  "n": 18,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/create-logger.test.js",
+  "line": 54,
+  "label": "misread"
+ },
+ {
+  "n": 19,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/exception-stream.test.js",
+  "line": 58,
+  "label": "misread"
+ },
+ {
+  "n": 20,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/helpers/handler-tests.js",
+  "line": 23,
+  "label": "misread"
+ },
+ {
+  "n": 21,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/helpers/handler-tests.js",
+  "line": 14,
+  "label": "misread"
+ },
+ {
+  "n": 22,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/logger.test.js",
+  "line": 143,
+  "label": "misread"
+ },
+ {
+  "n": 23,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/create-logger.test.js",
+  "line": 36,
+  "label": "misread"
+ },
+ {
+  "n": 24,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/transports/console.test.js",
+  "line": 62,
+  "label": "misread"
+ },
+ {
+  "n": 25,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/exception-stream.test.js",
+  "line": 37,
+  "label": "misread"
+ },
+ {
+  "n": 26,
+  "pkg": "i18next",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/typescript/parse-interpolation-false/t.test.ts",
+  "line": 31,
+  "label": "idiom"
+ },
+ {
+  "n": 27,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/logger.test.js",
+  "line": 245,
+  "label": "misread"
+ },
+ {
+  "n": 28,
+  "pkg": "react-use",
+  "rule": "SF-JS-005",
+  "severity_at_time": "medium",
+  "file": "src/useBattery.ts",
+  "line": 57,
+  "label": "lead"
+ },
+ {
+  "n": 29,
+  "pkg": "i18next",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/typescript/misc/t.test.ts",
+  "line": 138,
+  "label": "idiom"
+ },
+ {
+  "n": 30,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/logger.test.js",
+  "line": 124,
+  "label": "misread"
+ },
+ {
+  "n": 31,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/transports/stream.test.js",
+  "line": 43,
+  "label": "misread"
+ },
+ {
+  "n": 32,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/container.test.js",
+  "line": 75,
+  "label": "misread"
+ },
+ {
+  "n": 33,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/logger.test.js",
+  "line": 274,
+  "label": "misread"
+ },
+ {
+  "n": 34,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/logger.test.js",
+  "line": 512,
+  "label": "misread"
+ },
+ {
+  "n": 35,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/integration/logger.test.js",
+  "line": 7,
+  "label": "lead"
+ },
+ {
+  "n": 36,
+  "pkg": "formik",
+  "rule": "SF-JS-005",
+  "severity_at_time": "medium",
+  "file": "website/src/components/addRouterEvents.tsx",
+  "line": 24,
+  "label": "lead"
+ },
+ {
+  "n": 37,
+  "pkg": "react-use",
+  "rule": "SEC-013",
+  "severity_at_time": "medium",
+  "file": "stories/util/ShowDocs.tsx",
+  "line": 18,
+  "label": "idiom"
+ },
+ {
+  "n": 38,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/helpers/handler-tests.js",
+  "line": 30,
+  "label": "misread"
+ },
+ {
+  "n": 39,
+  "pkg": "formik",
+  "rule": "TST-102",
+  "severity_at_time": "high",
+  "file": "packages/formik-native/test/blah.test.ts",
+  "line": 2,
+  "label": "lead"
+ },
+ {
+  "n": 40,
+  "pkg": "winston",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/unit/winston/winston.test.js",
+  "line": 13,
+  "label": "misread"
+ }
+]

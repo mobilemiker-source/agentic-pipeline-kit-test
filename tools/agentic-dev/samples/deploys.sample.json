@@ -1,0 +1,32 @@
+[
+  {
+    "deployed_at": "2026-12-01T15:00:00Z",
+    "failed": false,
+    "pr": 101
+  },
+  {
+    "deployed_at": "2026-12-02T18:00:00Z",
+    "failed": true,
+    "pr": 102
+  },
+  {
+    "deployed_at": "2026-12-03T12:00:00Z",
+    "failed": true,
+    "pr": 103
+  },
+  {
+    "deployed_at": "2026-12-01T17:00:00Z",
+    "failed": false,
+    "pr": 201
+  },
+  {
+    "deployed_at": "2026-12-02T17:00:00Z",
+    "failed": false,
+    "pr": 202
+  },
+  {
+    "deployed_at": "2026-12-04T10:00:00Z",
+    "failed": false,
+    "pr": null
+  }
+]

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-code-gate"
+version = "1.0.0"
+description = "Finds the failures AI-written code hides, and points a human reviewer at file:line."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+license = { text = "LicenseRef-Proprietary" }
+
+[project.scripts]
+acg = "agentic_code_gate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

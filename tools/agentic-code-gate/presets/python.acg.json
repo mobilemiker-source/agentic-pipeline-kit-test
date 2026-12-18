@@ -1,0 +1,6 @@
+{
+  "fail_on": "high",
+  "ignore": [".venv/**", "venv/**", "build/**", "dist/**", "**/migrations/**", "**/__pycache__/**"],
+  "external_tools": ["ruff", "gitleaks", "pip-audit", "semgrep"],
+  "stop_gate": true
+}

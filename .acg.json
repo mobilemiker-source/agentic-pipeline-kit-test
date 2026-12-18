@@ -1,0 +1,26 @@
+{
+  "fail_on": "high",
+  "ai_findings_advisory": true,
+  "ignore": [
+    ".venv/**",
+    "venv/**",
+    "build/**",
+    "dist/**",
+    "**/migrations/**",
+    "**/__pycache__/**",
+    "node_modules/**",
+    "tools/agentic-code-gate/**",
+    "tools/agentic-dev/**"
+  ],
+  "external_tools": [
+    "ruff",
+    "gitleaks",
+    "pip-audit",
+    "semgrep"
+  ],
+  "stop_gate": true,
+  "external_run_elsewhere": [
+    "gitleaks",
+    "pip-audit"
+  ]
+}

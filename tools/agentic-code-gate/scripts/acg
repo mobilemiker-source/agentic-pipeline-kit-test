@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""Launcher that works without installing the package.
+
+Usage: python3 scripts/acg gate .   (or ./scripts/acg gate .)
+Inside a Claude Code plugin the folder is ${CLAUDE_PLUGIN_ROOT}.
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(HERE), "src"))
+
+from agentic_code_gate.cli import main  # noqa: E402
+
+if __name__ == "__main__":
+    sys.exit(main())

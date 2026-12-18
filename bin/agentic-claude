@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Start Claude Code with the team's two plugins loaded from this repository's tools/ folder:
+#   agentic-dev      guard rules, reviewer agents, pr-ready, handoff-readiness, weekly scorecard
+#   agentic-code-gate   hidden-failure checks and the pull-request pre-review
+# Everyone on the team starts Claude Code with this launcher so the same rules are always on.
+# Any extra arguments are passed to claude unchanged.
+set -euo pipefail
+root="$(git rev-parse --show-toplevel 2>/dev/null)" || { echo "agentic-claude: run this inside the repository" >&2; exit 1; }
+for p in agentic-dev agentic-code-gate; do
+  [ -d "$root/tools/$p" ] || { echo "agentic-claude: tools/$p is missing. See docs/SETUP-ORDER.md." >&2; exit 1; }
+done
+exec "${CLAUDE_BIN:-claude}" --plugin-dir "$root/tools/agentic-dev" --plugin-dir "$root/tools/agentic-code-gate" "$@"

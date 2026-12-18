@@ -1,0 +1,9 @@
+{
+  "fail_on": "high",
+  "ignore": ["node_modules/**", "dist/**", "build/**", "coverage/**", ".next/**", "**/*.min.js", "**/generated/**"],
+  "assertion_names": [],
+  "external_tools": ["gitleaks", "npm-audit", "semgrep"],
+  "any_per_file": 8,
+  "suppressions_per_file": 8,
+  "stop_gate": true
+}

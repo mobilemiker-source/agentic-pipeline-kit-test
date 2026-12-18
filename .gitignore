@@ -1,0 +1,9 @@
+# agentic-dev working files
+.agentic-dev/review/
+.agentic-dev/state/
+.agentic-dev/scorecard/
+# .agentic-dev/logs/ holds hook-events.jsonl, which is audit evidence.
+# Either commit it, or export it to retained storage on a schedule. Do not delete it during an audit period.
+
+# agentic-code-gate working files and reports
+.acg/

@@ -1,0 +1,117 @@
+{
+  "created": "2026-12-05T14:50:11+00:00",
+  "entries": {
+    "00cb986fe301c367": {
+      "evidence": "except OSError: / pass",
+      "file": "scripts/hooks/stop_gate.py",
+      "rule_id": "SF-PY-012"
+    },
+    "0e07b998b83d4011": {
+      "evidence": "except (OSError, ValueError): / return 0 /",
+      "file": "scripts/hooks/stop_gate.py",
+      "rule_id": "SF-PY-004"
+    },
+    "1117bd7adafd87c8": {
+      "evidence": "4463 lines of source, no CI configuration found",
+      "file": ".",
+      "rule_id": "PRC-002"
+    },
+    "31228d7b570a531e": {
+      "evidence": "except ValueError: / return [] / out = []",
+      "file": "src/agentic_code_gate/deps.py",
+      "rule_id": "SF-PY-004"
+    },
+    "31e24d5012261314": {
+      "evidence": "except (ValueError, TypeError): / pass",
+      "file": "src/agentic_code_gate/deps.py",
+      "rule_id": "SF-PY-012"
+    },
+    "35c0ab88f4aaba04": {
+      "evidence": "except Exception: # an expression ast.unparse cannot render is simply not a user-facing message / return False /",
+      "file": "src/agentic_code_gate/silent.py",
+      "rule_id": "SF-PY-004"
+    },
+    "62d6679a2981c712": {
+      "evidence": "_MARKER_MED = re.compile(r\"(?i)not implemented\\b|lorem ipsum|coming soon|dummy data|fake data|mock data|placeholder (?:t",
+      "file": "src/agentic_code_gate/stubs.py",
+      "rule_id": "STB-005"
+    },
+    "66e59cd7dbd42148": {
+      "evidence": "except (SyntaxError, ValueError): / continue",
+      "file": "src/agentic_code_gate/deps.py",
+      "rule_id": "SF-PY-012"
+    },
+    "734021dd56690a3d": {
+      "evidence": "10 suppression comments in this file (2 blanket) at lines 34, 35, 36",
+      "file": "src/agentic_code_gate/diffscan.py",
+      "rule_id": "STA-003"
+    },
+    "7437606790eb2067": {
+      "evidence": "_SAMPLE_VALUES = re.compile(r\"(?i)\\b(?:john|jane)\\s+(?:doe|smith)\\b|\\bacme\\s+(?:corp|inc|co)\\b|\\bfoo@bar\\.|\\b(?:test|use",
+      "file": "src/agentic_code_gate/stubs.py",
+      "rule_id": "STB-005"
+    },
+    "7625d5fe9153cfc8": {
+      "evidence": "\"Pass arguments as a list without shell=True.\"),",
+      "file": "src/agentic_code_gate/rules.py",
+      "rule_id": "SEC-011"
+    },
+    "b1c62a537dbd19c8": {
+      "evidence": "r\"PYTEST_CURRENT_TEST|['\\\"]pytest['\\\"]\\s+in\\s+sys\\.modules|sys\\.modules.*pytest|JEST_WORKER_ID|NODE_ENV\\s*===?\\s*['\\\"]te",
+      "file": "src/agentic_code_gate/diffscan.py",
+      "rule_id": "GAM-007"
+    },
+    "b727ae0efa81005e": {
+      "evidence": "except OSError: / continue",
+      "file": "src/agentic_code_gate/vet.py",
+      "rule_id": "SF-PY-012"
+    },
+    "c0f9ca17127090aa": {
+      "evidence": "except Exception: # ast.unparse cannot render some odd expressions; skipping one is safe because the other rules still c",
+      "file": "src/agentic_code_gate/silent.py",
+      "rule_id": "SF-PY-002"
+    },
+    "ccddf2f62bc0547a": {
+      "evidence": "except OSError: / pass",
+      "file": "src/agentic_code_gate/external.py",
+      "rule_id": "SF-PY-012"
+    },
+    "d502b8f83c4917d2": {
+      "evidence": "9 suppression comments in this file (2 blanket) at lines 22, 72",
+      "file": "src/agentic_code_gate/structure.py",
+      "rule_id": "STA-003"
+    },
+    "dee6d7a0ed67d3b9": {
+      "evidence": "except BrokenPipeError: / return 0 /",
+      "file": "src/agentic_code_gate/cli.py",
+      "rule_id": "SF-PY-004"
+    },
+    "ec10fb0dfc86dfd9": {
+      "evidence": "except Exception: # an expression ast.unparse cannot render is simply not a logger call / return False / return False",
+      "file": "src/agentic_code_gate/silent.py",
+      "rule_id": "SF-PY-004"
+    },
+    "f17ee986cd4b2208": {
+      "evidence": "except (SyntaxError, ValueError): / return 0 # reported as COV-001 by the silent-failure scan / lines = f.text.split(\"\\n",
+      "file": "src/agentic_code_gate/testquality.py",
+      "rule_id": "SF-PY-004"
+    },
+    "fb4e2971bb58ef3f": {
+      "evidence": "(\"SEC-010\", \"high\", re.compile(r\"verify\\s*=\\s*False|rejectUnauthorized\\s*:\\s*false|NODE_TLS_REJECT_UNAUTHORIZED\\s*=\\s*['",
+      "file": "src/agentic_code_gate/security.py",
+      "rule_id": "SEC-010"
+    },
+    "fc267982296db9a4": {
+      "evidence": "elif is_comment and not (f.lang == \"python\" and re.search(r\"(?i)lorem ipsum\", line) and not _MARKER_LOW.search(line)) an",
+      "file": "src/agentic_code_gate/stubs.py",
+      "rule_id": "STB-005"
+    },
+    "fd0dba0f550ba117": {
+      "evidence": "if rule == \"SEC-013\" and \"dangerouslySetInnerHTML\" in line and _static_dangerous(lines, k):",
+      "file": "src/agentic_code_gate/security.py",
+      "rule_id": "SEC-013"
+    }
+  },
+  "tool_version": "1.0.0",
+  "version": 1
+}

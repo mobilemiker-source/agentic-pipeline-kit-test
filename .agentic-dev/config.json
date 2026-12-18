@@ -1,0 +1,20 @@
+{
+  "gate_commands": [
+    "ruff check --extend-exclude tools --extend-exclude .github .",
+    "python -m pytest -q --ignore=tools"
+  ],
+  "gate_timeout_seconds": 900,
+  "gate_max_blocks": 5,
+  "protected_branches": ["main", "master", "production", "prod"],
+  "extra_protected_paths": [
+    ".acg.json",
+    ".acg-baseline.json",
+    "CODEOWNERS",
+    ".github/CODEOWNERS",
+    ".github/pull_request_template.md",
+    "tools/agentic-code-gate/*",
+    "tools/agentic-dev/*",
+    "infra/*",
+    "migrations/*"
+  ]
+}

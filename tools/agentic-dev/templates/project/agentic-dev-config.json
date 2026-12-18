@@ -1,0 +1,7 @@
+{
+  "gate_commands": ["make check"],
+  "gate_timeout_seconds": 900,
+  "gate_max_blocks": 5,
+  "protected_branches": ["main", "master", "production", "prod"],
+  "extra_protected_paths": ["infra/*", "migrations/*"]
+}

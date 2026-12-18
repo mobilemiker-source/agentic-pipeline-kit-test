@@ -1,0 +1,24 @@
+{
+  "name": "agentic-code-gate",
+  "version": "1.0.0",
+  "description": "Finds the failures AI-written code hides: swallowed errors, tests that prove nothing, gamed checks, stubs, invented packages, secrets, scope drift. Static checks plus AI auditors, with a pull-request pre-review that points a human reviewer at file:line.",
+  "author": {
+    "name": "[company]"
+  },
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "code-review",
+    "quality-gate",
+    "agentic",
+    "typescript",
+    "react",
+    "node",
+    "python"
+  ],
+  "network": {
+    "hosts": [
+      "pypi.org",
+      "registry.npmjs.org"
+    ]
+  }
+}

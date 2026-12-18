@@ -1,0 +1,21 @@
+# Who must approve changes. With "Require review from Code Owners" turned on in branch protection
+# (admin/branch-protection.json does this), a pull request cannot merge until someone listed here,
+# who is not the author, approves it. That is how "the senior developer approves" is enforced by GitHub.
+#
+# Replace the line below with your GitHub team. Use a TEAM of at least two senior developers, not one person:
+# GitHub does not let anyone approve their own pull request, so a lone senior developer could never
+# get their own work approved.
+#
+# CHOOSE ONE and delete the other:
+#   * @mobilemiker-source      (a GitHub team; the usual choice)
+#   * @SENIOR_DEV_HANDLE @SECOND_SENIOR_DEV_HANDLE   (named people, no team)
+*  @mobilemiker-source
+
+# The files that control the checks themselves need the same senior approval, listed again on purpose
+# so it stays true if the line above is ever narrowed to some folders.
+/.github/            @mobilemiker-source
+/.agentic-dev/        @mobilemiker-source
+/.claude/            @mobilemiker-source
+/.acg.json           @mobilemiker-source
+/.acg-baseline.json  @mobilemiker-source
+/tools/              @mobilemiker-source

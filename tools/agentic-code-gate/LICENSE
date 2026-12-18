@@ -1,0 +1,9 @@
+Copyright (c) 2026 [company]. All rights reserved.
+
+This plugin is for [company]' internal use and for contractors working on
+[company] systems under a written agreement. It is not licensed for
+redistribution or for use outside [company] projects.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. It is a set of guardrails and reporting aids, not a substitute for
+branch protection, code review or your own security controls.

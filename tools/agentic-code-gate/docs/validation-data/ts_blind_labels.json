@@ -1,0 +1,362 @@
+[
+ {
+  "n": 1,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "source/types/ky.ts",
+  "line": 110,
+  "label": "misread"
+ },
+ {
+  "n": 2,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "test-d/request-options.ts",
+  "line": 31,
+  "label": "misread"
+ },
+ {
+  "n": 3,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "source/types/options.ts",
+  "line": 200,
+  "label": "misread"
+ },
+ {
+  "n": 4,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "source/types/options.ts",
+  "line": 72,
+  "label": "misread"
+ },
+ {
+  "n": 5,
+  "pkg": "ky",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/retry.ts",
+  "line": 4892,
+  "label": "misread"
+ },
+ {
+  "n": 6,
+  "pkg": "express",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "test/Router.js",
+  "line": 202,
+  "label": "idiom"
+ },
+ {
+  "n": 7,
+  "pkg": "ky",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/fetch.ts",
+  "line": 555,
+  "label": "misread"
+ },
+ {
+  "n": 8,
+  "pkg": "ky",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/main.ts",
+  "line": 934,
+  "label": "misread"
+ },
+ {
+  "n": 9,
+  "pkg": "express",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "test/Router.js",
+  "line": 91,
+  "label": "idiom"
+ },
+ {
+  "n": 10,
+  "pkg": "ky",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/main.ts",
+  "line": 632,
+  "label": "misread"
+ },
+ {
+  "n": 11,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "source/utils/type-guards.ts",
+  "line": 145,
+  "label": "misread"
+ },
+ {
+  "n": 12,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "test-d/request-options.ts",
+  "line": 34,
+  "label": "misread"
+ },
+ {
+  "n": 13,
+  "pkg": "ky",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/hooks.ts",
+  "line": 7799,
+  "label": "misread"
+ },
+ {
+  "n": 14,
+  "pkg": "express",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "test/res.location.js",
+  "line": 293,
+  "label": "misread"
+ },
+ {
+  "n": 15,
+  "pkg": "express",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "test/res.location.js",
+  "line": 183,
+  "label": "misread"
+ },
+ {
+  "n": 16,
+  "pkg": "ky",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/main.ts",
+  "line": 684,
+  "label": "misread"
+ },
+ {
+  "n": 17,
+  "pkg": "json-server",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "src/bin.ts",
+  "line": 175,
+  "label": "idiom"
+ },
+ {
+  "n": 18,
+  "pkg": "ky",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/main.ts",
+  "line": 2350,
+  "label": "misread"
+ },
+ {
+  "n": 19,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "test-d/json-undefined-schema.ts",
+  "line": 4,
+  "label": "misread"
+ },
+ {
+  "n": 20,
+  "pkg": "ky",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/response-size.ts",
+  "line": 388,
+  "label": "misread"
+ },
+ {
+  "n": 21,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "source/types/options.ts",
+  "line": 81,
+  "label": "misread"
+ },
+ {
+  "n": 22,
+  "pkg": "ky",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/main.ts",
+  "line": 3570,
+  "label": "misread"
+ },
+ {
+  "n": 23,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "test-d/response-size.ts",
+  "line": 9,
+  "label": "misread"
+ },
+ {
+  "n": 24,
+  "pkg": "express",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "test/Router.js",
+  "line": 459,
+  "label": "idiom"
+ },
+ {
+  "n": 25,
+  "pkg": "express",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "test/Router.js",
+  "line": 44,
+  "label": "misread"
+ },
+ {
+  "n": 26,
+  "pkg": "ky",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/main.ts",
+  "line": 4243,
+  "label": "misread"
+ },
+ {
+  "n": 27,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "source/types/hooks.ts",
+  "line": 240,
+  "label": "misread"
+ },
+ {
+  "n": 28,
+  "pkg": "immer",
+  "rule": "TST-102",
+  "severity_at_time": "high",
+  "file": "__tests__/empty.ts",
+  "line": 14,
+  "label": "lead"
+ },
+ {
+  "n": 29,
+  "pkg": "ky",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/response-size.ts",
+  "line": 492,
+  "label": "misread"
+ },
+ {
+  "n": 30,
+  "pkg": "express",
+  "rule": "SF-JS-004",
+  "severity_at_time": "medium",
+  "file": "lib/view.js",
+  "line": 202,
+  "label": "idiom"
+ },
+ {
+  "n": 31,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "source/types/retry.ts",
+  "line": 162,
+  "label": "misread"
+ },
+ {
+  "n": 32,
+  "pkg": "express",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "test/Router.js",
+  "line": 19,
+  "label": "misread"
+ },
+ {
+  "n": 33,
+  "pkg": "ky",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/hooks.ts",
+  "line": 5957,
+  "label": "misread"
+ },
+ {
+  "n": 34,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "source/types/hooks.ts",
+  "line": 188,
+  "label": "misread"
+ },
+ {
+  "n": 35,
+  "pkg": "ky",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/retry.ts",
+  "line": 1212,
+  "label": "misread"
+ },
+ {
+  "n": 36,
+  "pkg": "ky",
+  "rule": "TST-101",
+  "severity_at_time": "medium",
+  "file": "test/response-size.ts",
+  "line": 169,
+  "label": "misread"
+ },
+ {
+  "n": 37,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "test-d/json-undefined-schema.ts",
+  "line": 19,
+  "label": "misread"
+ },
+ {
+  "n": 38,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "source/types/options.ts",
+  "line": 407,
+  "label": "misread"
+ },
+ {
+  "n": 39,
+  "pkg": "express",
+  "rule": "TST-101",
+  "severity_at_time": "high",
+  "file": "test/app.listen.js",
+  "line": 7,
+  "label": "idiom"
+ },
+ {
+  "n": 40,
+  "pkg": "ky",
+  "rule": "STB-007",
+  "severity_at_time": "medium",
+  "file": "source/types/ky.ts",
+  "line": 141,
+  "label": "misread"
+ }
+]

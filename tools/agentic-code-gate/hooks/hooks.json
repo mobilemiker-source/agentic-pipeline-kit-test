@@ -1,0 +1,30 @@
+{
+  "description": "Agentic Code Gate: ask a person before the gate's own control files are edited, and run the quick gate before an agent may say it is done.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/hooks/guard_files.py"],
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/hooks/stop_gate.py"],
+            "timeout": 150
+          }
+        ]
+      }
+    ]
+  }
+}

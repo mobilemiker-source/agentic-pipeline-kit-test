@@ -1,0 +1,3 @@
+{
+  "ignore": ["tools/**", "docs/validation-data/**", "src/agentic_code_gate/selftest.py"]
+}

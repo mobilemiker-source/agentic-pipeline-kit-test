@@ -1,0 +1,9 @@
+{
+  "name": "agentic-dev",
+  "version": "0.2.0",
+  "description": "Guardrails, independent review subagents and scorecard skills for agentic software development. 0.2.0 adds the agentic-code-gate pre-review step to pr-ready.",
+  "author": {
+    "name": "[company]"
+  },
+  "license": "LicenseRef-Proprietary"
+}
