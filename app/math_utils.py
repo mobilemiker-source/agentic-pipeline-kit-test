@@ -3,3 +3,6 @@
 
 def add(a: int, b: int) -> int:
     return a + b
+
+# Approval test (T12.2): a harmless comment.
+# second push
