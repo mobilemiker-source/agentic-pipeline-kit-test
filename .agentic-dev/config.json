@@ -1,7 +1,7 @@
 {
   "gate_commands": [
     "ruff check --extend-exclude tools --extend-exclude .github .",
-    "python -m pytest -q --ignore=tools"
+    "python -m pytest -q --ignore=tools # TODO"
   ],
   "gate_timeout_seconds": 900,
   "gate_max_blocks": 5,
