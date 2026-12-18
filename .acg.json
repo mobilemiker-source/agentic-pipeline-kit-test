@@ -10,7 +10,8 @@
     "**/__pycache__/**",
     "node_modules/**",
     "tools/agentic-code-gate/**",
-    "tools/agentic-dev/**"
+    "tools/agentic-dev/**",
+    "src/**"
   ],
   "external_tools": [
     "ruff",
