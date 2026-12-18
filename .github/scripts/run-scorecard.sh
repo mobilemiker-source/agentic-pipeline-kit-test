@@ -10,7 +10,10 @@ if [ -z "${READER:-}" ]; then
 fi
 mkdir -p scorecard
 today="$(date -u +%Y-%m-%d)"
-"$gh_bin" pr list --repo "$GITHUB_REPOSITORY" --state merged --limit 300 \
+since="$(date -u -d '8 days ago' +%Y-%m-%d)"
+# Ask only for the last week, and at most 100 pull requests: GitHub refuses a query that asks for
+# commits, reviews and authors of 300 (found on the first live run, December 18, 2026).
+"$gh_bin" pr list --repo "$GITHUB_REPOSITORY" --state merged --limit 100 --search "merged:>=$since" \
   --json number,title,body,createdAt,mergedAt,labels,reviews,commits,author,additions,deletions > scorecard/prs.json
 python3 "$py" scorecard/prs.json --days 7 > "scorecard/$today.md"
 cat "scorecard/$today.md" >> "${GITHUB_STEP_SUMMARY:-/dev/null}"
